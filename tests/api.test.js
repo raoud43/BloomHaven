@@ -137,7 +137,10 @@ test('admin can manage products and orders; customers cannot', async (t) => {
 
   result = await admin('/api/auth/login', {
     method: 'POST',
-    body: { email: 'admin@bloomhaven.local', password: 'Admin123!' },
+    body: {
+      email: process.env.ADMIN_EMAIL || 'admin@bloomhaven.local',
+      password: process.env.ADMIN_PASSWORD || 'Admin123!',
+    },
   });
   assert.equal(result.response.status, 200);
   assert.equal(result.data.user.role, 'admin');
