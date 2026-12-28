@@ -1,0 +1,23 @@
+name: Unpack README upload
+on:
+  push:
+    branches: [feature/full-stack-backend]
+    paths: [BloomHaven-readme.zip]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/full-stack-backend
+      - name: Unpack README and screenshots
+        run: |
+          unzip -o BloomHaven-readme.zip
+          rm -f BloomHaven-readme.zip .github/workflows/unpack-readme.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add professional README with live demo link and screenshots"
+          git push
