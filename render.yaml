@@ -1,0 +1,31 @@
+# Render Blueprint for BloomHaven
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: bloomhaven
+    runtime: node
+    plan: free
+    branch: feature/full-stack-backend
+    buildCommand: npm test
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      # Free Render services have an ephemeral filesystem: this SQLite file
+      # is recreated (and reseeded) whenever the service redeploys or restarts.
+      # For persistent orders/accounts, attach a paid persistent disk and point
+      # DATABASE_PATH at its mount path, or migrate to Render Postgres.
+      - key: DATABASE_PATH
+        value: /tmp/bloomhaven.db
+      - key: ADMIN_EMAIL
+        value: admin@bloomhaven.local
+      # Render generates a strong admin password; view it in the Render
+      # dashboard under the service's Environment tab.
+      - key: ADMIN_PASSWORD
+        generateValue: true

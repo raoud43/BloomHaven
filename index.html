@@ -1,553 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>complete responsive flower website design tutorial</title>
-
-    <!-- Bootstrap CSS -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- font awesome cdn link  -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-
-    <!-- custom css file link  -->
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-
-    <!-- Swiper JS -->
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-
-    <!-- Custom JS -->
-    <script src="js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BloomHaven — fresh flowers, bouquets and floral gifts delivered across Saudi Arabia.">
+  <title>BloomHaven — Fresh Flowers & Floral Gifts</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/home.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">BloomHaven<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a>
+        <a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+        <a href="admin.html" data-admin-link hidden>Admin</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="wishlistButton" aria-label="Open wishlist">♡<span class="badge" id="wishlistBadge" hidden>0</span></button>
+        <button class="icon-button" id="cartButton" aria-label="Open cart">🛒<span class="badge" id="cartBadge" hidden>0</span></button>
+        <a class="account-link" href="profile.html" id="accountLink">Sign in</a>
+        <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
 
-<!-- header section starts  -->
-
-<header>
-    <section class="flex">
-        <div id="menu-bar" class="fas fa-bars"></div>
-        <input type="checkbox" name="" id="toggler">
-        <label for="toggler" class="fas fa-bars"></label>
-        <label for="toggler" class="fas fa-times" id="close"></label>
-
-        <a href="#" class="logo">BloomHaven<span>.</span></a>
-
-        <nav class="navbar">
-            <a href="#home">home</a>
-            <a href="#about">about</a>
-            <a href="#products">products</a>
-            <a href="#review">review</a>
-            <a href="#contact">contact</a>
-        </nav>
-
-        <div class="icons">
-            <div class="wishlist-container">
-                <a href="#" class="fas fa-heart" id="wishlist-btn">
-                    <span class="wishlist-counter">0</span>
-                </a>
-            </div>
-            <div class="cart-container">
-                <a href="#" class="fas fa-shopping-cart" id="cart-btn">
-                    <span class="cart-counter">0</span>
-                </a>
-            </div>
-            <a href="profile.html" class="fas fa-user"></a>
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Fresh flowers, thoughtfully arranged</div>
+          <h1>Make their day <em>bloom.</em></h1>
+          <p>Handpicked bouquets and floral gifts for birthdays, thank-yous, celebrations — and the days that need no reason at all.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#products">Shop flowers</a>
+            <a class="btn secondary" href="track-order.html">Track an order</a>
+          </div>
+          <div class="hero-proof">
+            <span><strong>Fresh</strong>arranged to order</span>
+            <span><strong>Free delivery</strong>on orders over 200 SAR</span>
+            <span><strong>Saudi Arabia</strong>branch pickup available</span>
+          </div>
         </div>
-    </section>
-</header>
-
-<!-- header section ends -->
-
-<!-- home section starts  -->
-
-<div class="home-container">
-
-    <section class="home" id="home">
-
-        <div class="content">
-            <h3>fresh flowers</h3>
-            <span> natural & beautiful flowers </span>
-            <p>Welcome to BloomHaven, your destination for fresh and vibrant flowers. Our handpicked blooms bring beauty and joy to every occasion. Explore our collection and find the perfect flowers for any moment!</p>
-            <a href="#" class="btn">shop now</a>
-        </div>
-        
+      </div>
     </section>
 
-</div>
-
-<!-- home section ends -->
-
-<!-- about section starts  -->
-
-<section class="about" id="about">
-
-    <h1 class="heading"> <span> about </span> us </h1>
-
-    <div class="row">
-
-        <div class="video-container">
-            <video src="images/about-vid.mp4" loop autoplay muted></video>
-            <h3>best flower sellers</h3>
-        </div>
-
-        <div class="content">
-            <h3>why choose us?</h3>
-            <p>
-                At BLOOM HAVEN, we believe in creating a shopping experience that is as delightful as the products we offer. Here's why our customers love us:
-                <br>
-                <p>🌸✨ Premium Quality: We handpick the finest products to ensure elegance, durability, and satisfaction.</p>
-                <p>🛍️ Wide Selection: Our exclusive collections feature a variety of stylish and unique items for every occasion.</p>
-                <p>📦🚚 Fast & Reliable Delivery: Your orders are delivered swiftly and securely to your doorstep.</p>
-                <p>  💖 Exceptional Customer Service: Our team is always ready to assist you with any inquiries or concerns.</p>
-                <p> 🎁 Exclusive Collections: Discover unique and stylish items you won't find anywhere else.</p>
-                <p>Shop with confidence at BLOOM HAVEN where elegance meets excellence! 🌸✨</p>
-                
-            </p>
-            <a href="#" class="btn">learn more</a>
-        </div>
-
+    <div class="container benefits" aria-label="Store benefits">
+      <article class="benefit"><img src="images/icon-1.png" alt=""><div><h3>Fast delivery</h3><p>Free over 200 SAR</p></div></article>
+      <article class="benefit"><img src="images/icon-2.png" alt=""><div><h3>Freshness promise</h3><p>Checked before dispatch</p></div></article>
+      <article class="benefit"><img src="images/icon-3.png" alt=""><div><h3>Gifts & offers</h3><p>For every occasion</p></div></article>
+      <article class="benefit"><img src="images/icon-4.png" alt=""><div><h3>Pay on delivery</h3><p>Cash or card</p></div></article>
     </div>
 
-</section>
-
-<!-- about section ends -->
-
-<!-- icons section starts  -->
-
-<div class="icons-container">
-
-    <section class="box-container">
-
-        <div class="box">
-            <img src="images/icon-1.png" alt="">
-            <div class="info">
-                <h3>free delivery</h3>
-                <span>on all orders</span>
-            </div>
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <figure class="video-card">
+          <video src="images/about-vid.mp4" autoplay muted loop playsinline></video>
+          <figcaption>Best flower sellers</figcaption>
+        </figure>
+        <div>
+          <div class="eyebrow">About BloomHaven</div>
+          <h2 class="heading">Why choose <span>us?</span></h2>
+          <p class="lead">We believe ordering flowers should feel as delightful as receiving them: clear prices, real stock, saved favourites, and an order you can track from confirmation to delivery.</p>
+          <ul class="check-list">
+            <li><span><strong>Premium quality.</strong> Flowers are selected for colour, freshness and presentation.</span></li>
+            <li><span><strong>Wide selection.</strong> Bouquets, roses, seasonal arrangements and gift sets.</span></li>
+            <li><span><strong>Reliable delivery.</strong> Branch pickup or delivery company, with status updates in your account.</span></li>
+            <li><span><strong>Anonymous gifting.</strong> Send flowers without revealing the sender, with an optional gift message.</span></li>
+          </ul>
+          <a class="btn" href="#products">Explore the collection</a>
         </div>
-    
-        <div class="box">
-            <img src="images/icon-2.png" alt="">
-            <div class="info">
-                <h3>10 days returns</h3>
-                <span>moneyback guarantee</span>
-            </div>
-        </div>
-    
-        <div class="box">
-            <img src="images/icon-3.png" alt="">
-            <div class="info">
-                <h3>offer & gifts</h3>
-                <span>on all orders</span>
-            </div>
-        </div>
-    
-        <div class="box">
-            <img src="images/icon-4.png" alt="">
-            <div class="info">
-                <h3>secure paymens</h3>
-                <span>protected by paypal</span>
-            </div>
-        </div>
-       
+      </div>
     </section>
 
-</div>
-
-<!-- icons section ends -->
-
-<!-- prodcuts section starts  -->
-
-<section class="products" id="products">
-    <h1 class="heading"> latest <span>products</span> </h1>
-
-    <div class="container">
-        <!-- Search and Filters -->
-        <div class="search-container">
-            <div class="search-box-container">
-                <input type="text" class="search-box" id="searchInput" placeholder="Search for flowers...">
-                <i class="fas fa-search search-icon"></i>
-            </div>
-            <div class="filter-container">
-                <select class="form-select" id="sort-products">
-                    <option value="featured">Featured</option>
-                    <option value="price-low">Price: Low to High</option>
-                    <option value="price-high">Price: High to Low</option>
-                    <option value="name">Name: A to Z</option>
-                </select>
-                <select class="form-select" id="price-range">
-                    <option value="all">All Prices</option>
-                    <option value="0-50">Under 50 SAR</option>
-                    <option value="50-100">50 - 100 SAR</option>
-                    <option value="100+">Over 100 SAR</option>
-                </select>
-            </div>
+    <section class="section" id="products">
+      <div class="container">
+        <div class="center">
+          <div class="eyebrow">The collection</div>
+          <h2 class="heading">Latest <span>products</span></h2>
+          <p class="lead">Live prices and stock from the BloomHaven database. Add flowers to your cart or save them to your wishlist.</p>
         </div>
 
-        <!-- Categories -->
-        <div class="filter-buttons mb-4">
-            <button class="filter-btn active" data-filter="all">All Flowers</button>
-            <button class="filter-btn" data-filter="bouquets">Bouquets</button>
-            <button class="filter-btn" data-filter="roses">Roses</button>
-            <button class="filter-btn" data-filter="seasonal">Seasonal</button>
-            <button class="filter-btn" data-filter="gifts">Gifts</button>
+        <div class="shop-toolbar">
+          <div class="field"><label for="searchInput">Search</label><input class="input" id="searchInput" type="search" placeholder="Search roses, gifts, spring…"></div>
+          <div class="field"><label for="sortProducts">Sort by</label>
+            <select class="select" id="sortProducts">
+              <option value="featured">Featured</option><option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option><option value="name">Name: A to Z</option><option value="newest">Newest</option>
+            </select>
+          </div>
+          <div class="field"><label for="priceRange">Price range</label>
+            <select class="select" id="priceRange">
+              <option value="all">All prices</option><option value="0-50">Under 50 SAR</option>
+              <option value="50-100">50–100 SAR</option><option value="100-">Over 100 SAR</option>
+            </select>
+          </div>
         </div>
 
-        <!-- No Results Message -->
-        <div id="no-results" class="text-center mb-4" style="display: none;">
-            <h3>No products found</h3>
-            <p>Try adjusting your search or filter criteria</p>
+        <div class="category-row" id="categoryRow" aria-label="Product categories">
+          <button class="chip active" type="button" data-category="all">All flowers</button>
+          <button class="chip" type="button" data-category="bouquets">Bouquets</button>
+          <button class="chip" type="button" data-category="roses">Roses</button>
+          <button class="chip" type="button" data-category="seasonal">Seasonal</button>
+          <button class="chip" type="button" data-category="gifts">Gifts</button>
         </div>
 
-        <div class="row box-container">
-            <div class="box" data-product-id="1">
-                <span class="discount">-10%</span>
-                <div class="image">
-                    <img src="images/img-1.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Rose Bouquet</h3>
-                    <div class="price">45.99 SAR <span>55.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="2">
-                <span class="discount">-15%</span>
-                <div class="image">
-                    <img src="images/img-2.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Spring Mix</h3>
-                    <div class="price">89.99 SAR <span>105.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="3">
-                <span class="discount">-5%</span>
-                <div class="image">
-                    <img src="images/img-3.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Red Roses</h3>
-                    <div class="price">35.99 SAR <span>39.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="4">
-                <span class="discount">-20%</span>
-                <div class="image">
-                    <img src="images/img-4.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Gift Box Special</h3>
-                    <div class="price">120.99 SAR <span>149.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="5">
-                <span class="discount">-17%</span>
-                <div class="image">
-                    <img src="images/img-5.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Mixed Bouquet</h3>
-                    <div class="price">75.99 SAR <span>89.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="6">
-                <span class="discount">-3%</span>
-                <div class="image">
-                    <img src="images/img-6.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Summer Collection</h3>
-                    <div class="price">65.99 SAR <span>69.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="7">
-                <span class="discount">-18%</span>
-                <div class="image">
-                    <img src="images/img-7.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Rose Gift Box</h3>
-                    <div class="price">155.99 SAR <span>189.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="8">
-                <span class="discount">-10%</span>
-                <div class="image">
-                    <img src="images/img-8.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Spring Bouquet</h3>
-                    <div class="price">85.99 SAR <span>95.99 SAR</span></div>
-                </div>
-            </div>
-
-            <div class="box" data-product-id="9">
-                <span class="discount">-5%</span>
-                <div class="image">
-                    <img src="images/img-9.jpg" alt="">
-                    <div class="icons">
-                        <a href="#" class="fas fa-heart wishlist-toggle"></a>
-                        <a href="#" class="cart-btn">add to cart</a>
-                    </div>
-                </div>
-                <div class="content">
-                    <h3>Special Gift Set</h3>
-                    <div class="price">135.99 SAR <span>142.99 SAR</span></div>
-                </div>
-            </div>
+        <div class="product-grid" id="productGrid" aria-live="polite">
+          <div class="empty-state"><span class="big">🌷</span>Loading fresh flowers…</div>
         </div>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-
-<!-- prodcuts section ends -->
-
-<!-- review section starts  -->
-
-<section class="review" id="review">
-
-<h1 class="heading"> customer's <span>review</span> </h1>
-
-<div class="box-container">
-
-    <div class="box">
-        <div class="stars">
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="center">
+          <div class="eyebrow">Customer reviews</div>
+          <h2 class="heading">Loved by <span>flower givers</span></h2>
         </div>
-        <p>Amazing experience! The flowers were fresh and beautiful. The order was delivered quickly, and the process was smooth and easy. I highly recommend shopping here!</p>
-        <div class="user">
-            <img src="images/pic-1.png" alt="">
-            <div class="user-info">
-                <h3>ali</h3>
-                <span>happy customer</span>
+        <div class="review-grid" id="reviewGrid"></div>
+        <div class="card" id="reviewFormCard" hidden>
+          <h3>Leave a review</h3>
+          <form id="reviewForm" class="form-grid">
+            <div class="field"><label for="reviewRating">Rating</label>
+              <select class="select" id="reviewRating"><option value="5">★★★★★</option><option value="4">★★★★☆</option><option value="3">★★★☆☆</option><option value="2">★★☆☆☆</option><option value="1">★☆☆☆☆</option></select>
             </div>
-        <span class="fas fa-quote-right"></span>
-    </div>
-    </div>
-
-    <div class="box">
-        <div class="stars">
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
+            <div class="field"><label for="reviewComment">Your review</label><input class="input" id="reviewComment" maxlength="1000" placeholder="How were the flowers?" required></div>
+            <div class="field full"><button class="btn" type="submit">Publish review</button></div>
+          </form>
         </div>
-        <p>Great store! The flowers were stunning, and the bouquet I ordered was incredible. Customer service was professional and quick to respond to my inquiries. I will definitely shop here again</p>
-        <div class="user">
-            <img src="images/pic-2.png" alt="">
-            <div class="user-info">
-                <h3> sara </h3>
-                <span>happy customer</span>
-            </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="eyebrow">Contact us</div>
+          <h2 class="heading">We would love to <span>hear from you</span></h2>
+          <p class="lead">Questions about an order, a custom bouquet, or a corporate gift? Send a message and it will be saved for the BloomHaven team.</p>
+          <img src="images/contact-img.svg" alt="Illustration of contacting BloomHaven">
         </div>
-        <span class="fas fa-quote-right"></span>
-    </div>
-
-    <div class="box">
-        <div class="stars">
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-            <i class="fas fa-star"></i>
-        </div>
-        <p>The best online shopping experience. The flowers were fresh, and the quality was excellent. My order arrived on time, and the prices were very reasonable. Thank you, BloomHaven</p>
-        <div class="user">
-            <img src="images/pic-3.png" alt="">
-            <div class="user-info">
-                <h3> fahad</h3>
-                <span>happy customer</span>
-            </div>
-        </div>
-        <span class="fas fa-quote-right"></span>
-    </div>
-
-</div>
-    
-</section>
-
-<!-- review section ends -->
-
-<!-- contact section starts  -->
-
-<section class="contact" id="contact">
-
-    <h1 class="heading"> <span> contact </span> us </h1>
-
-    <div class="row">
-
-        <form action="">
-            <input type="text" placeholder="name" class="box">
-            <input type="email" placeholder="email" class="box">
-            <input type="number" placeholder="number" class="box">
-            <textarea name="" class="box" placeholder="message" id="" cols="30" rows="10"></textarea>
-            <input type="submit" value="send message" class="btn">
+        <form class="card" id="contactForm">
+          <div class="alert success" id="contactSuccess" hidden>Thank you — your message has been saved.</div>
+          <div class="alert error" id="contactError" hidden></div>
+          <div class="form-grid">
+            <div class="field"><label for="contactName">Name</label><input class="input" id="contactName" autocomplete="name" required></div>
+            <div class="field"><label for="contactEmail">Email</label><input class="input" id="contactEmail" type="email" autocomplete="email" required></div>
+            <div class="field full"><label for="contactPhone">Phone (optional)</label><input class="input" id="contactPhone" type="tel" autocomplete="tel"></div>
+            <div class="field full"><label for="contactMessage">Message</label><textarea class="textarea" id="contactMessage" maxlength="2000" required></textarea></div>
+          </div>
+          <p><button class="btn full" type="submit">Send message</button></p>
         </form>
+      </div>
+    </section>
+  </main>
 
-        <div class="image">
-            <img src="images/contact-img.svg" alt="">
-        </div>
-
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="logo" href="index.html">BloomHaven<span>.</span></a><p>Fresh flowers and floral gifts, arranged with care in Saudi Arabia.</p></div>
+        <div><h3>Quick links</h3><a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#reviews">Reviews</a></div>
+        <div><h3>My account</h3><a href="profile.html">Profile</a><a href="track-order.html">Track order</a><a href="checkout.html">Checkout</a><a href="admin.html" data-admin-link hidden>Owner dashboard</a></div>
+        <div><h3>Contact</h3><a href="tel:+966500000000">+966 50 000 0000</a><a href="mailto:hello@bloomhaven.local">hello@bloomhaven.local</a><span>Riyadh, Saudi Arabia</span></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 BloomHaven. All rights reserved.</span><span>Prices include VAT.</span></div>
     </div>
-
-</section>
-
-<!-- contact section ends -->
-
-
-<div class="owner-buttons">
-    <button class="owner-btn">
-      <i class="fas fa-box-open"></i>
-      View & Manage Orders As Owner
-    </button>
-    <button class="owner-btn">
-      <i class="fas fa-chart-bar"></i>
-      View Collected Marketing Data
-    </button>
-  </div>
-  
-
-<!-- footer section starts  -->
-
-<section class="footer">
-
-    <div class="box-container">
-
-        <div class="box">
-            <h3>quick links</h3>
-            <a href="#">home</a>
-            <a href="#">about</a>
-            <a href="#">products</a>
-            <a href="#">review</a>
-            <a href="#">contact</a>
-        </div>
-
-        <div class="box">
-            <h3>extra links</h3>
-            <a href="#">my account</a>
-            <a href="#">my order</a>
-            <a href="#">my favorite</a>
-        </div>
-
-        <div class="box">
-            <h3>locations</h3>
-            <a href="#">Qassim</a>
-            <a href="#">Jeddah</a>
-            <a href="#">Mecca</a>
-            <a href="#">Dammam</a>
-        </div>
-
-        <div class="box">
-            <h3>contact info</h3>
-            <a href="#">+96606668198</a>
-            <a href="#">tesgb435@gmail.com</a>
-            <a href="#">Saudi Arabia, Riyadh </a>
-            <img src="images/payment.png" alt="">
-        </div>
-
-    </div>
-
-    <div class="credit"> created by <span> Team BH Designer </span> | all rights reserved </div>
-
-</section>
-
-<!-- footer section ends -->
-
-<!-- Cart Modal -->
-<div class="cart-modal">
-    <div class="cart-content">
-        <h2>Your Cart</h2>
-        <i class="fas fa-times close-cart"></i>
-        <div class="cart-items">
-            <!-- Cart items will be dynamically added here -->
-        </div>
-        <div class="empty-cart">
-            <i class="fas fa-shopping-cart"></i>
-            <p>Your cart is empty</p>
-        </div>
-        <div class="cart-footer">
-            <div class="discount-amount" style="display: none;">
-                <!-- Discount amount will be displayed here -->
-            </div>
-            <div class="cart-total">
-                <span>Total:</span>
-                <span class="total-price">$0.00</span>
-            </div>
-            <button class="checkout-btn">
-                <i class="fas fa-shopping-bag"></i> Checkout
-            </button>
-        </div>
-    </div>
-</div>
-
-<!-- Wishlist Modal -->
-<div class="wishlist-modal">
-    <div class="wishlist-content">
-        <span class="close-wishlist">&times;</span>
-        <h2>Your Wishlist</h2>
-        <div class="wishlist-items"></div>
-        <div class="empty-wishlist">
-            <i class="fas fa-heart"></i>
-            <p>Your wishlist is empty</p>
-        </div>
-    </div>
-</div>
-
-<script>
-console.log(JSON.parse(localStorage.getItem('cart')));
-console.log(JSON.parse(localStorage.getItem('products')));
-</script>
+  </footer>
 </body>
 </html>

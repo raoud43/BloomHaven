@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Dashboard — BloomHaven</title><link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script><script src="js/admin.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner">
+    <a class="logo" href="index.html">BloomHaven<span>.</span></a>
+    <nav class="main-nav"><a href="index.html">Store</a><a href="#adminProducts">Products</a><a href="#adminOrders">Orders</a><a href="#adminMessages">Messages</a></nav>
+    <div class="header-actions">
+      <button class="icon-button" id="wishlistButton" aria-label="Open wishlist">♡<span class="badge" id="wishlistBadge" hidden>0</span></button>
+      <button class="icon-button" id="cartButton" aria-label="Open cart">🛒<span class="badge" id="cartBadge" hidden>0</span></button>
+      <a class="account-link" href="profile.html" id="accountLink">Sign in</a>
+      <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+    </div>
+  </div></header>
+
+  <main class="container">
+    <section class="page-hero">
+      <div class="eyebrow">Owner dashboard</div>
+      <h1 class="heading">Manage <span>BloomHaven</span></h1>
+      <p class="lead">Products, stock, orders and customer messages — all from the database.</p>
+    </section>
+
+    <section class="card center" id="adminLocked" hidden>
+      <h2>Admin sign-in required</h2>
+      <p class="lead">Sign in with the owner account to manage the store.</p>
+      <p class="form-note">Local demo: admin@bloomhaven.local / Admin123!</p>
+      <button class="btn" id="adminSignIn" type="button">Sign in as admin</button>
+    </section>
+
+    <div id="adminContent" hidden>
+      <div class="alert error" id="adminError" hidden></div>
+      <section class="stats-grid" id="statsGrid"></section>
+
+      <section class="admin-section" id="adminProducts">
+        <div class="admin-section-head"><h2>Products</h2><button class="btn" id="newProduct" type="button">+ Add product</button></div>
+        <form class="card" id="productForm" hidden>
+          <h3 id="productFormTitle">Add product</h3>
+          <input type="hidden" id="productId">
+          <div class="form-grid">
+            <div class="field"><label for="productName">Name</label><input class="input" id="productName" required></div>
+            <div class="field"><label for="productCategory">Category</label>
+              <select class="select" id="productCategory"><option value="bouquets">Bouquets</option><option value="roses">Roses</option><option value="seasonal">Seasonal</option><option value="gifts">Gifts</option></select></div>
+            <div class="field"><label for="productPrice">Price (SAR)</label><input class="input" id="productPrice" type="number" min="0" step="0.01" required></div>
+            <div class="field"><label for="productCompare">Compare-at price (SAR)</label><input class="input" id="productCompare" type="number" min="0" step="0.01"></div>
+            <div class="field"><label for="productStock">Stock</label><input class="input" id="productStock" type="number" min="0" step="1" required></div>
+            <div class="field"><label for="productImage">Image path or https URL</label><input class="input" id="productImage" value="images/img-1.jpg" required></div>
+            <div class="field full"><label for="productDescription">Description</label><textarea class="textarea" id="productDescription"></textarea></div>
+            <label class="check-row"><input type="checkbox" id="productFeatured"><span>Featured product</span></label>
+            <label class="check-row"><input type="checkbox" id="productActive" checked><span>Visible in store</span></label>
+          </div>
+          <p><button class="btn" type="submit">Save product</button>
+          <button class="btn secondary" id="cancelProduct" type="button">Cancel</button></p>
+        </form>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="adminProductRows"></tbody>
+        </table></div>
+      </section>
+
+      <section class="admin-section" id="adminOrders">
+        <div class="admin-section-head"><h2>Orders</h2>
+          <select class="inline-select" id="orderStatusFilter">
+            <option value="">All statuses</option><option>pending</option><option>confirmed</option><option>preparing</option>
+            <option>shipped</option><option>delivered</option><option>cancelled</option>
+          </select>
+        </div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th></tr></thead>
+          <tbody id="adminOrderRows"></tbody>
+        </table></div>
+      </section>
+
+      <section class="admin-section" id="adminMessages">
+        <h2>Customer messages</h2>
+        <div id="adminMessageList" class="stack"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-bottom"><span>© 2026 BloomHaven</span><a href="index.html">Back to store</a></div></footer>
+</body>
+</html>
