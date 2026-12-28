@@ -1,0 +1,23 @@
+name: Unpack BloomHaven upload
+on:
+  push:
+    branches: [feature/full-stack-backend]
+    paths: [BloomHaven-full-stack.zip]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/full-stack-backend
+      - name: Unpack project files
+        run: |
+          unzip -o BloomHaven-full-stack.zip
+          rm -f BloomHaven-full-stack.zip js/script.js .github/workflows/unpack-bloomhaven.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Build BloomHaven full-stack backend with SQLite, admin dashboard and Render config"
+          git push
